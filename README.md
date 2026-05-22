@@ -1,2 +1,0 @@
-# CarDiagnostics
-Privacy Policy
